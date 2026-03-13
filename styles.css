@@ -1,0 +1,124 @@
+:root {
+    --color1: #ECE7D1;
+    --color2: #D2DCB6;
+    --color3: #778873;
+    --color4: #F77F00;
+    --color5: #A1BC98;
+    --color6: #BFC9D1;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+body {
+    background-color: var(--color1)
+}
+
+.hidden {
+    display: none;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+select,
+input,
+label {
+    margin-left: 10px;
+}
+
+div {
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+close-form-button {
+    background-color: none;
+    border: none;
+    cursor: pointer;
+}
+
+h1, h2 {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#category-list {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: var(--light-grey);
+  align-self: center;
+  width: 80%;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+
+#category-list,
+h1,
+h2,
+label {
+  color: var(--color3);
+}
+
+category-list p {
+    color: var(--color3);
+}
+
+
+button {
+  cursor: pointer;
+  padding: 5px;
+  width: 100px;
+  margin: 10px;
+  color: var(--color1);
+  background-color: var(--color4);
+  background-image: linear-gradient(#5DD3B6, #4D2FB2);
+  border-color: var(--golden-yellow);
+  border-width: 3px;
+  
+}
+
+button:hover {
+  background-image: linear-gradient(#00F7FF, #36656B);
+}
+
+section {
+  margin-top: 60px;
+  border: 2px solid var(--golden-yellow);
+  width: fit-content;
+  border-radius: 10px;
+}
+
+#main-section {
+  background-color: var(--color2);
+  color: var(--color1);
+    margin-right: 20px;
+}
+
+#form-section {
+  background-color: var(--color5);
+  color: var(--color3);
+  margin-right: 20px;
+}
+
+#bookmark-list-section {
+  background-color: var(--color6);
+  color: var(--color3);
+}
